@@ -28,7 +28,7 @@ p{margin:0}
 .p-listra{background:repeating-linear-gradient(-45deg,var(--laranja) 0 14px,var(--laranja-claro) 14px 28px)}
 .p-bolinha{background:radial-gradient(var(--verde) 28%,transparent 30%) 0 0/18px 18px,var(--verde-claro)}
 .p-arco{background:repeating-radial-gradient(circle at 0 100%,var(--laranja) 0 22px,var(--laranja-cl2) 22px 44px)}
-.p-onda{background-color:var(--verde);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='40' viewBox='0 0 120 40'%3E%3Cpath d='M0 20 C20 0 40 0 60 20 S100 40 120 20' fill='none' stroke='%23BFE3A8' stroke-width='9'/%3E%3C/svg%3E");background-size:120px 40px}
+.p-onda{background-color:var(--verde);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='40' viewBox='0 0 120 40'%3E%3Cpath d='M0 20 C20 0 40 0 60 20 S100 40 120 20' fill='none' stroke='%23FFFFFF' stroke-width='9'/%3E%3C/svg%3E");background-size:120px 40px}
 
 /* ===== botões ===== */
 .btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:800;font-size:17px;letter-spacing:-.01em;text-decoration:none;padding:15px 24px;border:var(--borda);border-radius:999px;box-shadow:4px 4px 0 var(--tinta);transition:transform .18s,box-shadow .18s,background .2s;cursor:pointer}
@@ -602,3 +602,62 @@ a.jan{text-decoration:none;color:inherit}
 @media (max-width:640px){.ficha dl div,.ficha-case div{grid-template-columns:minmax(0,1fr)}.burst .coco{font-size:15px!important}}
 .form fieldset{min-width:0;min-inline-size:0}
 .form .corpo-f>*,.campo>*{min-width:0}
+
+/* ================================================================
+   PALETA PATUÁ · revisão de 30/11 (Maria Flor)
+   Sem preto e sem fundos pastel. Fundos: branco, verde e laranja.
+   O verde escuro da marca fica só para texto, contornos e sombras.
+   ================================================================ */
+:root{
+  --tinta:#1C561D;
+  --creme:#FFFFFF;
+  --verde-claro:#FFFFFF; --verde-cl2:#FFFFFF;
+  --laranja-claro:#FFFFFF; --laranja-cl2:#FFFFFF;
+}
+/* faixas que eram escuras */
+.ticker{background:var(--laranja);color:var(--tinta)}
+.ticker i{color:var(--branco)}
+.ticker.claro{background:var(--verde);color:var(--branco)}
+.ticker.claro i{color:var(--laranja)}
+footer{background:var(--verde);color:var(--branco)}
+.foot p,.foot .end,.foot .marca,.foot .marca .logo-f{color:var(--branco)}
+.foot .k{display:inline-block;background:var(--laranja);color:var(--tinta);padding:3px 10px 1px;border-radius:6px}
+.foot a{background-image:linear-gradient(var(--laranja),var(--laranja))}
+.legal{border-top-color:rgba(255,255,255,.35);color:var(--branco)}
+.kicker{background:var(--verde);color:var(--branco)}
+.grade-sec .kicker,.ph.verde .kicker,.manifesto .kicker,.vaga-card .kicker{background:var(--laranja)!important;color:var(--tinta)!important}
+.guia-topo{background:var(--verde);color:var(--branco)}
+.c3{background:var(--verde);color:var(--branco)}
+.tela{background:var(--verde)}
+.fita-vhs{background:var(--verde);color:var(--branco)}
+.fita-vhs .rolos{color:var(--branco)}
+.fone{background:var(--laranja)}
+.fone .leg small{background:var(--laranja);color:var(--tinta)}
+.palco .sem-sinal span{background:var(--verde);color:var(--branco);border-color:var(--branco)}
+
+/* fundos que eram pastel */
+.servicos,.sec.creme,.sec.verdinho,.grade-sec{background:var(--branco)}
+.sec.creme{border-top:var(--borda)}
+.sec.laranjinha{background:var(--laranja)}
+.sec.laranjinha .kicker{background:var(--verde);color:var(--branco)}
+.vs article:first-child{background:var(--branco)}
+#servicos{background:var(--laranja)}
+.grade-sec{background:var(--verde);color:var(--branco);border-top:var(--borda)}
+.guia{color:var(--tinta)}
+.prog.agora{box-shadow:inset 8px 0 0 var(--laranja)}
+.jan .tipo{background:var(--verde);color:var(--branco)}
+.jan .tipo.p{background:var(--laranja);color:var(--tinta)}
+.opcoes label:hover{border-color:var(--laranja)}
+.opcoes label:has(input:checked){background:var(--verde);color:var(--branco)}
+.opcoes input{accent-color:var(--laranja)}
+.campo.invalido input,.campo.invalido select,.campo.invalido textarea{background:var(--branco);border-color:var(--laranja);box-shadow:0 0 0 3px var(--laranja)}
+.erro{color:var(--tinta)}
+.erro::before{content:"⚠ ";color:var(--laranja)}
+.prose .preencher{background:var(--laranja)}
+.aviso{background:var(--branco);border-left:12px solid var(--laranja)}
+.exemplo{background:var(--laranja)}
+.manifesto .rodape-m p{color:var(--branco)}
+.pendente{background:repeating-linear-gradient(-45deg,transparent 0 14px,rgba(245,124,10,.16) 14px 28px),var(--branco)}
+.fone .leg{background:var(--branco);color:var(--tinta);text-shadow:none;padding:12px 14px;border:var(--borda);border-radius:14px;font-size:21px}
+.fone .leg small{background:var(--laranja);color:var(--tinta);border:2px solid var(--tinta)}
+.sec.laranjinha .exemplo{background:var(--branco)}
